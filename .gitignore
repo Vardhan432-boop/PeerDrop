@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+recieved/
+test_files/
+*.part
+test_notification.py
+build/
+dist/
+*.spec
+.vscode/
